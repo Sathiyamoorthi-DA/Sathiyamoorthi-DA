@@ -43,11 +43,6 @@ Practical Excel projects focused on data cleaning, analysis, reporting, and auto
 
 🔗 [Explore Excel Projects](https://github.com/Sathiyamoorthi-DA/Excel-Projects)
 
-### 🩱 Blissclub Sales Analytics
-Sales and business performance analysis for a D2C activewear brand using Power BI.
-
-🔗 [View Blissclub Project](https://github.com/Sathiyamoorthi-DA/blissclub-sales-analytics)
-
 ---
 
 ## 📈 Currently Learning
